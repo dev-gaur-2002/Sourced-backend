@@ -1,0 +1,6 @@
+node_modules/
+*.tsbuildinfo
+.env
+.env.*
+.DS_Store
+!.env.example
